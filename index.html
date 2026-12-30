@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="tr" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pixelarto — Piksel Boyama ve Sanat Stüdyosu</title>
+  <meta name="description" content="Pixelarto ile sayılarla piksel boyama yapın, fotoğraflarınızı piksel sanatına dönüştürün ve kendi eserlerinizi oluşturun.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap nav-inner">
+      <a class="logo" href="index.html">
+        <span class="logo-mark" aria-hidden="true"><span></span><span></span><span></span><span></span></span>
+        <span>Pixelarto</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#features" data-tr="Özellikler" data-en="Features">Özellikler</a>
+        <a href="privacy-policy.html" data-tr="Gizlilik Politikası" data-en="Privacy Policy">Gizlilik Politikası</a>
+        <a href="terms.html" data-tr="Kullanım Koşulları" data-en="Terms of Use">Kullanım Koşulları</a>
+        <div class="nav-controls">
+          <div class="lang-toggle" role="tablist" aria-label="Language">
+            <button id="btn-tr" class="active" type="button" onclick="setLang('tr')">TR</button>
+            <button id="btn-en" type="button" onclick="setLang('en')">EN</button>
+          </div>
+          <button id="theme-toggle" class="theme-btn" type="button" onclick="toggleTheme()" aria-label="Tema değiştir" aria-pressed="false">
+            <svg class="icon-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+            <svg class="icon-sun hidden" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+          </button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <!-- TURKISH -->
+    <div id="content-tr">
+      <section class="hero">
+        <h1>Sayılarla piksel boya, zihnini dinlendir.</h1>
+        <p class="lead">
+          Pixelarto; özenle hazırlanmış piksel sanatı koleksiyonu, fotoğraftan piksel dönüştürücüsü ve serbest çizim stüdyosuyla her yerde keyifle oynayabileceğin sade bir boyama deneyimi sunar.
+        </p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="#features">Keşfet</a>
+          <a class="btn btn-secondary" href="privacy-policy.html">Gizlilik Politikası</a>
+        </div>
+      </section>
+
+      <section id="features" class="section">
+        <div class="section-header">
+          <h2 class="section-title">Her dokunuşta sade ve akıcı</h2>
+          <p class="section-sub">Hem rahatlatıcı bir boyama molası hem de kendi piksel eserlerini üretebileceğin yaratıcı bir alan.</p>
+        </div>
+        <div class="feature-grid">
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>
+            </div>
+            <h3>Zengin Piksel Koleksiyonu</h3>
+            <p>10 farklı kategoride özenle hazırlanmış yüzlerce çizim arasından dilediğini seç, dilediğin yerde internetsiz boya.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+            </div>
+            <h3>Yardımcı Araçlar</h3>
+            <p>Boya Kovası, Renk Bombası, Sihirli Değnek ve Akıllı İpucu ile detaylı çizimleri keyifle ve zahmetsizce tamamla.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="12" cy="12" r="3"/></svg>
+            </div>
+            <h3>Kendi Eserini Oluştur</h3>
+            <p>Galerindeki fotoğrafları anında piksel şablonuna dönüştür ya da serbest tuvalde sıfırdan kendi piksel sanatını çiz.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polygon points="6 4 20 12 6 20 6 4"/></svg>
+            </div>
+            <h3>Timelapse ve Paylaşım</h3>
+            <p>Tamamladığın eserlerin hızlandırılmış boyama sürecini izle, yüksek kalitede galeriye kaydet veya sevdiklerinle paylaş.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="support" class="section">
+        <div class="support-row">
+          <div>
+            <h2>Destek ve İletişim</h2>
+            <p>Sorularınız, önerileriniz veya gizlilik talepleriniz için destek ekibimize her zaman yazabilirsiniz.</p>
+          </div>
+          <a class="btn btn-secondary" href="mailto:artogamesupport@gmail.com">artogamesupport@gmail.com</a>
+        </div>
+      </section>
+    </div>
+
+    <!-- ENGLISH -->
+    <div id="content-en" class="hidden">
+      <section class="hero">
+        <h1>Color by number, unwind with pixel art.</h1>
+        <p class="lead">
+          Pixelarto brings together a curated pixel art collection, an on-device photo pixelizer, and a freehand drawing studio in a calm, effortless experience you can enjoy anywhere.
+        </p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="#features-en">Explore</a>
+          <a class="btn btn-secondary" href="privacy-policy.html#en">Privacy Policy</a>
+        </div>
+      </section>
+
+      <section id="features-en" class="section">
+        <div class="section-header">
+          <h2 class="section-title">Calm, responsive, and effortless</h2>
+          <p class="section-sub">Designed for relaxing color-by-number sessions and creative pixel art making without clutter.</p>
+        </div>
+        <div class="feature-grid">
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>
+            </div>
+            <h3>Curated Artwork Library</h3>
+            <p>Explore thoughtfully crafted pixel artworks across 10 categories and paint smoothly anytime, even offline.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+            </div>
+            <h3>Helpful Power-Ups</h3>
+            <p>Use Paint Bucket, Color Bomb, Magic Wand, and Smart Hint to breeze through intricate pixel grids.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="12" cy="12" r="3"/></svg>
+            </div>
+            <h3>Create Your Own Art</h3>
+            <p>Turn your own photos into playable pixel templates right on your device, or draw from scratch in the canvas studio.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polygon points="6 4 20 12 6 20 6 4"/></svg>
+            </div>
+            <h3>Timelapse &amp; Sharing</h3>
+            <p>Watch your finished artwork come to life in a quick timelapse, save crisp images to your gallery, or share with friends.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="support-en" class="section">
+        <div class="support-row">
+          <div>
+            <h2>Support &amp; Contact</h2>
+            <p>Have a question, suggestion, or privacy request? Reach our support team anytime by email.</p>
+          </div>
+          <a class="btn btn-secondary" href="mailto:artogamesupport@gmail.com">artogamesupport@gmail.com</a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div>&copy; 2026 Pixelarto</div>
+      <div class="footer-links">
+        <a href="index.html" data-tr="Ana Sayfa" data-en="Home">Ana Sayfa</a>
+        <a href="privacy-policy.html" data-tr="Gizlilik Politikası" data-en="Privacy Policy">Gizlilik Politikası</a>
+        <a href="terms.html" data-tr="Kullanım Koşulları" data-en="Terms of Use">Kullanım Koşulları</a>
+        <a href="mailto:artogamesupport@gmail.com">artogamesupport@gmail.com</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="site.js"></script>
+</body>
+</html>
